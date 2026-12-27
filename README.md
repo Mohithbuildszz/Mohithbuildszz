@@ -1,257 +1,213 @@
 
-<!-- ===================== HEADER ===================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:161B22,100:00D9FF&text=Mohith%20Kumar&fontColor=FFFFFF&fontSize=60&fontAlignY=45&desc=Software%20Developer%20%7C%20AI%20%26%20Backend%20Engineering&descSize=18&descAlignY=65&animation=fadeIn"/>
-
-<a href="https://github.com/Mohithbuildszz">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+AI-powered+developer+tools;Exploring+backend+and+system+design;Turning+ideas+into+working+software;Learning+%7C+Building+%7C+Improving" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=60&lines=Hey%2C+I'm+Mohith+Kumar+%F0%9F%91%8B;Software+Developer+in+Progress;Building+AI+%26+Backend+Systems" />
 
 <p>
-<a href="https://github.com/Mohithbuildszz">
-<img src="https://img.shields.io/badge/GitHub-Mohithbuildszz-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/mohith-kumar-446349337/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://mohith-portfolio-eight.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-161B22?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="mailto:mohithkumar4225@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+  <a href="https://github.com/Mohithbuildszz">
+    <img src="https://img.shields.io/badge/GitHub-Mohithbuildszz-0D1117?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mohith-kumar-446349337/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=flat-square&logo=linkedin&logoColor=00D9FF"/>
+  </a>
+  <a href="https://mohith-portfolio-eight.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-0D1117?style=flat-square&logo=vercel&logoColor=00D9FF"/>
+  </a>
+  <a href="mailto:mohithkumar4225@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=flat-square&logo=gmail&logoColor=EA4335"/>
+  </a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00D9FF&height=1&section=header&width=100%"/>
 
 </div>
 
-<!-- ===================== ABOUT ===================== -->
-
-## About Me
+## `$ whoami`
 
 ```yaml
-name: Mohith Kumar S
-education: B.Tech Information Technology
-college: St. Joseph's College of Engineering, Chennai
-graduation: 2028
+Mohith Kumar S
+B.Tech Information Technology @ St. Joseph's College of Engineering
 
-experience:
-  - Software Engineering Intern @ Zoho Corporation
-  - Automation Testing Intern @ Facilio
-
-interests:
+Focus:
   - Backend Engineering
   - AI-powered Developer Tools
   - Software Development
   - Cloud & DevOps
 
-currently_building:
+Experience:
+  - Software Engineering Intern @ Zoho
+  - Automation Testing Intern @ Facilio
+
+Currently Building:
   - Zia AI
   - TaskFlow
 
-philosophy: "Build things. Understand them. Improve them."
+Philosophy: Build. Understand. Improve.
 ```
 
-<!-- ===================== TECH STACK ===================== -->
-
-## Tech Stack
+## `$ tech-stack`
 
 <div align="center">
 
-### Languages
+**LANGUAGES**
 
 <img src="https://skillicons.dev/icons?i=java,js,sql&theme=dark"/>
 
-### Frontend & Backend
+**FRONTEND & BACKEND**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css&theme=dark"/>
 
-### Databases
+**DATABASES**
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark"/>
 
-### Cloud & DevOps
+**CLOUD & INFRASTRUCTURE**
 
 <img src="https://skillicons.dev/icons?i=aws,docker,terraform,jenkins,githubactions,nginx&theme=dark"/>
 
-### AI & Developer Tools
+**TOOLS**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
 
 </div>
 
-<!-- ===================== PROJECTS ===================== -->
+## `$ ls ./projects`
 
-## Featured Projects
+<table>
+<tr>
+<td width="50%">
 
-<div align="center">
+### Zia AI
+
+<sub>AI · Developer Tools · Local LLM</sub>
+
+An AI-powered VS Code coding assistant using local language models to understand, search, and interact with project code.
+
+- RAG-based code retrieval
+- Semantic search with LanceDB
+- Ollama + Qwen integration
+- Agent tools for workspace operations
+- Streaming AI responses
 
 <a href="https://github.com/Mohithbuildszz/Zia-AI-Extention">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohithbuildszz&repo=Zia-AI-Extention&theme=github_dark&hide_border=true&border_radius=12"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=flat-square&logo=github&logoColor=black"/>
 </a>
+
+</td>
+<td width="50%">
+
+### TaskFlow
+
+<sub>MERN · Backend · DevOps</sub>
+
+A task management platform with authentication, REST APIs, and containerized deployment.
+
+- Task CRUD & dashboard
+- JWT & Google OAuth
+- Redis caching
+- Docker Compose
+- Terraform + AWS deployment
+
+<img src="https://img.shields.io/badge/IN_DEVELOPMENT-FFB86C?style=flat-square&logoColor=black"/>
 
 <a href="https://github.com/Mohithbuildszz/TASKFLOW">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohithbuildszz&repo=TASKFLOW&theme=github_dark&hide_border=true&border_radius=12"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=flat-square&logo=github&logoColor=black"/>
 </a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### CI/CD Automation
+
+<sub>AWS · Terraform · Docker · Jenkins</sub>
+
+Infrastructure provisioning and automated container deployment using AWS, Terraform, Docker, Jenkins, and GitHub Actions.
 
 <a href="https://github.com/Mohithbuildszz/CI-CD-project-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohithbuildszz&repo=CI-CD-project-&theme=github_dark&hide_border=true&border_radius=12"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=flat-square&logo=github&logoColor=black"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
-### Zia AI — AI-Powered Coding Assistant
-
-> An AI-powered VS Code extension that helps developers understand, search, and interact with their codebase using locally hosted language models.
-
-- Built with JavaScript, Node.js, and the VS Code Extension API.
-- Integrated Ollama and local Qwen models for context-aware coding assistance.
-- Implemented RAG using embeddings, code chunking, and LanceDB.
-- Added semantic code search, workspace exploration, file operations, and terminal execution.
-- Integrated Tree-sitter AST parsing and streaming AI responses.
-
-**Stack:** JavaScript · Node.js · Ollama · Qwen · RAG · LanceDB · Tree-sitter
-
-### TaskFlow — MERN Task Management Platform
-
-> A task management platform with authentication, REST APIs, and a containerized deployment architecture.
-
-- Developing user registration, authentication, and task CRUD operations.
-- Building REST APIs using Node.js, Express, MongoDB, and Mongoose.
-- Integrating JWT authentication, Google OAuth, and Redis caching.
-- Designing Docker Compose services with frontend, backend, Redis, and Nginx.
-- Planning GitHub Actions CI/CD and Terraform-based AWS infrastructure.
-
-**Stack:** React · Node.js · Express · MongoDB · Redis · Docker · Terraform · AWS
-
-### CI/CD Automation — AWS Infrastructure & Deployment
-
-> Infrastructure provisioning and automated container deployment using AWS, Terraform, Docker, and Jenkins.
-
-- Provisioned AWS VPC, subnets, route tables, security groups, and EC2 using Terraform.
-- Containerized a static web application using Docker and Nginx.
-- Configured Jenkins CI/CD pipelines integrated with GitHub.
-- Automated Docker image builds and GHCR publishing.
-- Deployed the containerized application to AWS EC2.
-
-**Stack:** AWS · Terraform · Docker · Jenkins · GitHub · GHCR · Nginx · Linux
-
-<!-- ===================== EXPERIENCE ===================== -->
-
-## Experience
+## `$ experience`
 
 <details>
-<summary><b>Zoho Corporation — Software Engineering Intern</b></summary>
+<summary><b>Zoho Corporation</b> · Software Engineering Intern · 2026</summary>
 
-June 2026 – July 2026
-
-- Engineered an AI-powered VS Code extension using JavaScript and Node.js.
+- Built an AI-powered VS Code extension using JavaScript and Node.js.
 - Integrated locally hosted Ollama language models.
 - Implemented semantic code search and RAG-based retrieval.
-- Developed agent tools for workspace exploration, file operations, terminal execution, and code modifications.
-- Integrated Tree-sitter AST parsing and compressed chat history management.
+- Built agent tools for workspace exploration, file operations, and terminal execution.
+- Integrated Tree-sitter AST parsing and compressed chat history.
 
 </details>
 
 <details>
-<summary><b>Facilio — Automation Testing Intern</b></summary>
+<summary><b>Facilio</b> · Automation Testing Intern · 2025–2026</summary>
 
-December 2025 – January 2026
-
-- Developed an Android mobile automation framework using Appium, Java, Selenium WebDriver, and TestNG.
-- Implemented reusable automation utilities using the Page Object Model.
-- Automated regression test scenarios for mobile applications.
+- Developed Android mobile automation using Appium, Java, Selenium, and TestNG.
+- Built reusable test utilities using the Page Object Model.
+- Automated regression test scenarios.
 
 </details>
 
-<!-- ===================== ACHIEVEMENTS ===================== -->
-
-## Achievements
+## `$ achievements`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Neurathon_'26-TOP_15%2F500%2B-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Mechovate_1.0-TOP_10_FINALIST-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SIH_Internal-TOP_50-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DSA-400%2B_PROBLEMS-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NEURATHON_'26-TOP_15%2F500%2B-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/MECHOVATE-TOP_10-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/SIH_INTERNAL-TOP_50-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/DSA-400%2B_PROBLEMS-161B22?style=flat-square&logo=leetcode&logoColor=FFA116"/>
+<img src="https://img.shields.io/badge/GDG_ON_CAMPUS-ORGANIZER-161B22?style=flat-square&logo=google&logoColor=4285F4"/>
+<img src="https://img.shields.io/badge/AWS_COMMUNITY_DAY-VOLUNTEER-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
 
 </div>
 
-- Ranked Top 15 among 500+ teams at Neurathon '26, a national-level hackathon.
-- Selected as a Top 10 finalist at Mechovate 1.0.
-- Selected among the Top 50 teams in Smart India Hackathon through internal college selection.
-- Solved 400+ coding problems, strengthening DSA and problem-solving skills.
-
-<!-- ===================== CERTIFICATIONS ===================== -->
-
-## Certifications
+## `$ certifications`
 
 <div align="center">
 
-<a href="https://www.credly.com/">
-<img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</a>
-
-<img src="https://img.shields.io/badge/GitHub-Foundations-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/NPTEL-Cloud_Computing_Elite-00599C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/NPTEL-Python_for_Data_Science_Elite-00599C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AWS_Educate-10%2B_Badges-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/GitHub-Foundations-161B22?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/NPTEL-Cloud_Computing_Elite-161B22?style=flat-square&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/NPTEL-Python_DS_Elite-161B22?style=flat-square&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/AWS_Educate-10%2B_Badges-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
 
 </div>
 
-<!-- ===================== LEADERSHIP ===================== -->
-
-## Leadership & Community
-
-- **Organizer** — Google Developer Groups on Campus, St. Joseph's College of Engineering (2026–2027).
-- **Volunteer** — AWS Community Day Chennai 2026.
-
-<!-- ===================== GITHUB STATS ===================== -->
-
-## GitHub Analytics
+## `$ github --stats`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mohithbuildszz&show_icons=true&theme=github_dark&hide_border=true&border_radius=12&include_all_commits=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohithbuildszz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&ring_color=00D9FF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohithbuildszz&layout=compact&theme=github_dark&hide_border=true&border_radius=12"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohithbuildszz&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Mohithbuildszz&theme=github-dark-blue&hide_border=true&border_radius=12"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Mohithbuildszz&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=777777"/>
 
 </div>
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-
-## Contribution Activity
+## `$ connect`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohithbuildszz&theme=github-compact&hide_border=true&area=true&color=00D9FF&line=00D9FF&point=FFFFFF"/>
+<a href="https://github.com/Mohithbuildszz">GitHub</a> ·
+<a href="https://www.linkedin.com/in/mohith-kumar-446349337/">LinkedIn</a> ·
+<a href="https://mohith-portfolio-eight.vercel.app/">Portfolio</a> ·
+<a href="mailto:mohithkumar4225@gmail.com">Email</a>
 
-</div>
+<br/><br/>
 
-<!-- ===================== SNAKE ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0D1117&height=80&section=footer"/>
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Mohithbuildszz/Mohithbuildszz/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-</div>
-
-<!-- ===================== FOOTER ===================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00D9FF,100:0D1117&section=footer"/>
-
-**Building software, one commit at a time.**
-
-<img src="https://komarev.com/ghpvc/?username=Mohithbuildszz&style=flat-square&color=00D9FF&label=PROFILE+VIEWS"/>
+<sub>Building things that solve real problems.</sub>
 
 </div>
